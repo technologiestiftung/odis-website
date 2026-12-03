@@ -7,7 +7,7 @@ tags:
 title: Haushaltsdaten als Netzwerkgraph
 blogLinkTitle: "Hier geht's zum Projekt"
 blogLink: https://sprachnetzwerk-digitalhaushalt.netlify.app/
-description: Im Rahmen der Agora Daten-Challenge visualisiert der Prototyp Digitalbegriffe aus Haushaltsdaten als Netwerkgraph und verknüpft sie mit Wikidata. 
+description: Im Rahmen der Agora Daten-Challenge visualisiert der Prototyp Digitalbegriffe aus Haushaltsdaten als Netzwerkgraph und verknüpft sie mit Wikidata. 
 date: 2026-12-04
 period: August 2026
 status: abgeschlossen
@@ -29,7 +29,7 @@ Hier wird der Teil des Digitalhaushalts betrachtet, der mittels der Methode zur 
 ## Unsere Umsetzung
 
 ### Datenaufbereitung
-Aus dem von der Agora bereitgestellten Datensatz wurden die Schlagwörter extrahiert und bereinigt. Weiterhin wurden Labels zu Einzelplänen, Hauptfunktionsgruppen usw. ergänzt.
+Aus dem von der Agora bereitgestellten Datensatz wurden die Schlagworte extrahiert und bereinigt. Weiterhin wurden Labels zu Einzelplänen, Hauptfunktionsgruppen usw. ergänzt.
 
 Anschließend wurde der Datensatz in einen Linked-Data-Wissensgraphen (RDF/Turtle) überführt. Die enthaltenen Schlagworte wurden als eigenständige Konzepte modelliert, miteinander verknüpft und den jeweiligen Einzelplänen zugeordnet.
 
@@ -54,7 +54,7 @@ Die Anwendung versteht sich dabei nicht als klassisches Recherchewerkzeug, sonde
 ### Der Digitalhaushalt ist eine Schätzung
 Die Grundlage dieser Anwendung ist nicht der Bundeshaushalt selbst, sondern der von der Agora Digitale Transformation berechnete Digitalhaushalt. Dieser basiert auf einer methodischen Auswertung von Haushaltstiteln und stellt eine fundierte Schätzung dar. Die zugrunde liegende Methodik wird von der Agora ausführlich dokumentiert und erläutert.
 
-### Begriffe wurden zusammengeführt - aber nicht vollständig vereinheitlicht
+### Begriffe wurden zusammengeführt, aber nicht vollständig vereinheitlicht
 Um die Daten analysierbar zu machen, mussten ähnliche Begriffe teilweise zusammengeführt werden. Dabei entsteht ein Spannungsfeld zwischen Vereinfachung und Genauigkeit.
 
 Beispielsweise sollen unterschiedliche Wortformen wie "digital" und "digitale" gemeinsam betrachtet werden. Gleichzeitig soll die fachliche Differenzierung erhalten bleiben. Deshalb werden spezialisierte Begriffe häufig weiterhin separat dargestellt.
@@ -68,8 +68,8 @@ Bei einigen Ansichten werden Budgetsummen für Begriffe aggregiert. Diese Werte 
 
 Wenn beispielsweise alle Haushaltstitel addiert werden, in denen das Schlagwort "Software" vorkommt, bedeutet dies nicht, dass die gesamte ausgewiesene Summe ausschließlich für Software ausgegeben wird. Ein Haushaltstitel kann mehrere Themen gleichzeitig umfassen, von denen ein Begriff nur einen Teil beschreibt.
 
-Die dargestellten Budgets zeigen daher vor allem die finanzielle Größenordnung der Haushaltstitel, in denen ein Begriff vorkommt – nicht die tatsächlichen Ausgaben für das jeweilige Thema.
+Die dargestellten Budgets zeigen daher vor allem die finanzielle Größenordnung der Haushaltstitel, in denen ein Begriff vorkommt, nicht die tatsächlichen Ausgaben für das jeweilige Thema.
 
 ### Prototyp mit begrenzter Entwicklungszeit
 
-Die Anwendung wurde im Rahmen einer zeitlich begrenzten Challenge entwickelt und ist als Prototyp zu verstehen. Trotz sorgfältiger Datenaufbereitung, manueller Qualitätssicherung und Plausibilitätsprüfungen können Fehler, unvollständige oder fehlerhafte Zuordnungen (insbesondere bei den Wikimedia- Verlinkungen) oder unerwartete Darstellungen auftreten.
+Die Anwendung wurde im Rahmen einer zeitlich begrenzten Challenge entwickelt und ist als Prototyp zu verstehen. Trotz sorgfältiger Datenaufbereitung, manueller Qualitätssicherung und Plausibilitätsprüfungen können Fehler, unvollständige oder falsche Zuordnungen (insbesondere bei den Wikimedia- Verlinkungen) oder unerwartete Darstellungen auftreten.
